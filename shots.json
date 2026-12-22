@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-live-duel.png",
+    "query": "?screen=arena&seed=arena-1&a=taktik&b=sprint&step=11"
+  },
+  {
+    "name": "2-replay.png",
+    "query": "?screen=replay&seed=arena-1&a=taktik&b=sprint&step=11"
+  },
+  {
+    "name": "3-leaderboard.png",
+    "query": "?screen=leaderboard&seed=league-1"
+  },
+  {
+    "name": "4-version-comparison.png",
+    "query": "?screen=compare&seed=compare-1"
+  }
+]
